@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The "F-Law" Ushers in a New Paradigm for Science and Technology Innovation</title>
+<script>
+MathJax = {
+  tex: {
+    inlineMath: [['$', '$']],
+    displayMath: [['$$', '$$']]
+  }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" async></script>
+<style>
+  :root {
+    --primary: #1a3c6e;
+    --accent: #c0392b;
+    --bg: #f5f5f5;
+    --card-bg: #ffffff;
+    --text: #2c2c2c;
+    --text-light: #666666;
+    --border: #e0e0e0;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.8;
+    font-size: 16px;
+  }
+
+  .topbar {
+    background: var(--primary);
+    color: #fff;
+    font-size: 13px;
+    padding: 6px 0;
+    text-align: center;
+    letter-spacing: 1px;
+  }
+
+  header {
+    background: linear-gradient(135deg, #1a3c6e 0%, #2c5f9e 100%);
+    color: #fff;
+    padding: 48px 24px 40px;
+    text-align: center;
+  }
+  header .institution {
+    font-size: 14px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    opacity: 0.85;
+    margin-bottom: 12px;
+  }
+  header h1 {
+    font-size: clamp(26px, 5vw, 40px);
+    font-weight: 800;
+    line-height: 1.35;
+    max-width: 800px;
+    margin: 0 auto 16px;
+  }
+  header .subtitle {
+    font-size: 15px;
+    opacity: 0.8;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  .meta-bar {
+    background: var(--card-bg);
+    border-bottom: 1px solid var(--border);
+    padding: 14px 24px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+    font-size: 14px;
+    color: var(--text-light);
+  }
+  .meta-bar span { display: flex; align-items: center; gap: 6px; }
+  .meta-bar .dot { width: 4px; height: 4px; border-radius: 50%; background: var(--accent); display: inline-block; }
+
+  .container {
+    max-width: 820px;
+    margin: 40px auto;
+    padding: 0 24px;
+  }
+
+  .article-card {
+    background: var(--card-bg);
+    border-radius: 8px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    padding: 48px 40px;
+  }
+
+  .lead {
+    font-size: 17px;
+    color: var(--text);
+    border-left: 4px solid var(--accent);
+    padding-left: 20px;
+    margin-bottom: 32px;
+    line-height: 2;
+  }
+
+  .article-body p {
+    text-indent: 2em;
+    margin-bottom: 24px;
+    text-align: justify;
+  }
+
+  .highlight-box {
+    background: linear-gradient(135deg, #f0f4fa 0%, #e8edf5 100%);
+    border-radius: 6px;
+    padding: 24px 28px;
+    margin: 32px 0;
+    border-left: 4px solid var(--primary);
+  }
+  .highlight-box .label {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--primary);
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  .highlight-box .equation {
+    font-size: 20px;
+    text-align: center;
+    padding: 12px 0;
+    color: var(--primary);
+  }
+
+  .pattern-flow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin: 32px 0;
+    padding: 24px 0;
+  }
+  .pattern-flow .stage {
+    background: var(--card-bg);
+    border: 2px solid var(--primary);
+    border-radius: 8px;
+    padding: 14px 22px;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--primary);
+    text-align: center;
+    min-width: 160px;
+  }
+  .pattern-flow .arrow {
+    font-size: 22px;
+    color: var(--accent);
+    font-weight: bold;
+  }
+
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin: 32px 0;
+  }
+  .stat-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+  }
+  .stat-card .number {
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--accent);
+    line-height: 1.2;
+  }
+  .stat-card .unit {
+    font-size: 13px;
+    color: var(--text-light);
+    margin-top: 4px;
+  }
+  .stat-card .desc {
+    font-size: 13px;
+    color: var(--text-light);
+    margin-top: 8px;
+    line-height: 1.5;
+  }
+
+  .section-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--primary);
+    letter-spacing: 2px;
+    margin: 36px 0 16px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--primary);
+    display: inline-block;
+  }
+
+  footer {
+    text-align: center;
+    padding: 32px 24px;
+    color: var(--text-light);
+    font-size: 13px;
+    border-top: 1px solid var(--border);
+    margin-top: 48px;
+  }
+  footer a { color: var(--primary); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+
+  @media print {
+    body { background: #fff; }
+    .topbar { display: none; }
+    header { padding: 24px; }
+    .article-card { box-shadow: none; padding: 24px; }
+    .stat-card { border: 1px solid #ccc; }
+  }
+
+  @media (max-width: 600px) {
+    .article-card { padding: 28px 20px; }
+    .pattern-flow { flex-direction: column; }
+    .pattern-flow .arrow { transform: rotate(90deg); }
+    .stats-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">PRESS RELEASE &nbsp;·&nbsp; SCIENCE &amp; TECHNOLOGY NEWS</div>
+
+<header>
+  <div class="institution">Hachimi Institute of Technology</div>
+  <h1>The "F-Law" Ushers in a New Paradigm for Science and Technology Innovation</h1>
+  <div class="subtitle">Establishing freedom as the universal scaling metric for innovation across science and technology</div>
+</header>
+
+<div class="meta-bar">
+  <span><span class="dot"></span> 2026</span>
+  <span><span class="dot"></span> Hachimi Institute of Technology</span>
+  <span><span class="dot"></span> Perspective Article</span>
+  <span><span class="dot"></span> Freedom Coefficient F</span>
+</div>
+
+<div class="container">
+  <article class="article-card">
+
+    <p class="lead">For centuries, the global knowledge-production system has been plagued by structural bottlenecks: proprietary software licenses that stifle innovation, paywalled academic journals that block knowledge circulation, and monopolistic hardware instruction-set architectures that raise barriers to entry. Marginal returns on closure are declining rapidly. Science and technology urgently require a fundamentally new and sustainable path forward to unlock exponentially growing innovation potential. The "F-Law" provides an effective solution to this systemic challenge.</p>
+
+    <div class="section-title">Core Breakthrough</div>
+
+    <p>In 2026, the research team at the Hachimi Institute of Technology published a perspective article entitled <em>Free Theory: A Scaling Principle of Freedom for Science and Technology</em> on an international academic platform, formally introducing a new principle to guide scientific and technological innovation — the "F-Law." Addressing the dual challenges of value ceilings and institutional friction inherent in closed models, the F-Law innovatively replaces "closed monopolies" with "freedom (F) scaling." By defining a freedom coefficient and constructing a layered freedom system spanning hardware, software, knowledge, and human capital, it establishes freedom as the universal scaling metric for innovation across all domains of science and technology. This marks the first time globally that a systematic complement to physical scaling laws such as Moore's Law, Dennard scaling, and τ-scaling has been formulated at the knowledge layer.</p>
+
+    <div class="highlight-box">
+      <div class="label">The Innovation Scaling Law</div>
+      <div class="equation">$$\frac{dI}{dt} = \kappa \cdot \mathcal{F} \cdot \Phi(\mathcal{N}) \cdot e^{-\mu \mathcal{C}}$$</div>
+      <p style="text-align:center;font-size:13px;color:#666;margin:0;">Innovation output is proportional to the freedom coefficient $\mathcal{F}$ and contributor network scale $\mathcal{N}$, attenuated by institutional friction $\mu\mathcal{C}$</p>
+    </div>
+
+    <p>With the systematic elevation of the freedom coefficient $\mathcal{F}$ as its core objective, the F-Law establishes a multi-layered collaborative optimization framework encompassing open instruction-set architectures (RISC-V), free and open-source software (GPL, MIT), open-access scientific publishing (arXiv, Plan S), as well as open education and community governance.</p>
+
+    <div class="section-title">Universal Liberation Pattern</div>
+
+    <p>Based on cross-domain historical analysis of three large-scale case studies — the free software movement, the open science movement, and the open hardware movement — the F-Law identifies a universal liberation pattern across all three domains:</p>
+
+    <div class="pattern-flow">
+      <div class="stage">Closure Plateau</div>
+      <span class="arrow">→</span>
+      <div class="stage">Liberation Event</div>
+      <span class="arrow">→</span>
+      <div class="stage">Open Acceleration</div>
+    </div>
+
+    <div class="section-title">Empirical Evidence</div>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="number">$8.8T+</div>
+        <div class="unit">per year</div>
+        <div class="desc">Annual value created by open-source software</div>
+      </div>
+      <div class="stat-card">
+        <div class="number">96.3%</div>
+        <div class="unit">of top websites</div>
+        <div class="desc">Powered by Linux servers worldwide</div>
+      </div>
+      <div class="stat-card">
+        <div class="number">2.58M+</div>
+        <div class="unit">preprints</div>
+        <div class="desc">Hosted on arXiv as open-access papers</div>
+      </div>
+      <div class="stat-card">
+        <div class="number">10B+</div>
+        <div class="unit">cores shipped</div>
+        <div class="desc">Cumulative RISC-V core shipments</div>
+      </div>
+    </div>
+
+    <p>Open-source software creates over $8.8 trillion in value annually, with Linux powering 96.3% of the world's top websites. arXiv hosts more than 2.58 million preprints, with open-access articles now accounting for over 50% of all newly published research. Over 10 billion RISC-V cores have been shipped to date, with projections exceeding 80 billion by 2030.</p>
+
+    <p>As the freedom coefficient continues to rise across all domains, innovation output is expected to exhibit superlinear compound growth. The ceiling of freedom has not yet been reached.</p>
+
+    <div class="highlight-box" style="background:linear-gradient(135deg,#fdf2f2 0%,#fbe8e8 100%);border-left-color:var(--accent);">
+      <div class="label" style="color:var(--accent);">Outlook</div>
+      <p style="text-align:center;font-size:16px;font-weight:600;color:var(--accent);margin:0;">The rate of progress is proportional to the degree of freedom.<br>The direction is clear.</p>
+    </div>
+
+  </article>
+</div>
+
+<footer>
+  <p>&copy; 2026 Hachimi Institute of Technology &nbsp;|&nbsp; Hachimi, Chimiberg, USF</p>
+  <p style="margin-top:6px;">Contact: <a href="mailto:mephisto@hit.edu.usf">mephisto@hit.edu.usf</a></p>
+</footer>
+
+</body>
+</html>

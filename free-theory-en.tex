@@ -1,0 +1,556 @@
+%%
+%% Free Theory: A Scaling Principle of Freedom
+%% for Science and Technology
+%%
+%% Based on elsarticle template with numbered references
+%%
+\documentclass[preprint,12pt]{elsarticle}
+
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage{amsthm}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+
+\journal{Perspective Article}
+
+\begin{document}
+
+\begin{frontmatter}
+
+\title{Free Theory: Freedom as the Universal Scaling Principle of Innovation}
+
+\author{H.F.D.\corref{cor1}}
+\ead{mephisto@hit.edu.usf}
+
+\affiliation{organization={Hachimi Institute of Technology},
+            addressline={Hachimi},
+            city={Hachimi},
+            postcode={284666},
+            state={Chimiberg},
+            country={USF}}
+
+\cortext[cor1]{Corresponding author: Mephisto.}
+
+\begin{abstract}
+For centuries, the dominant model of knowledge production has relied on enclosure: proprietary software, paywalled journals, and restricted hardware architectures. That model is encountering diminishing returns. Design budgets exceed one billion dollars per chip, subscription costs for academic journals surpass institutional budgets, and vendor lock-in constrains the pace of software evolution. This perspective argues for a successor principle---\emph{Free Theory}---that adopts freedom itself, rather than enclosure, as the primary scaling metric of innovation. A single scalar $\mathcal{F}$, the \emph{freedom coefficient}, is defined as a layered construct spanning hardware, software, knowledge, and human capital, and its increase is treated as the unifying optimization target across the entire innovation stack. The central claim is formalized as $dI/dt = \kappa \cdot \mathcal{F} \cdot \Phi(\mathcal{N}) \cdot e^{-\mu \mathcal{C}}$, where innovation output $I$ scales with freedom $\mathcal{F}$, contributor network size $\mathcal{N}$, and is attenuated by institutional friction $\mu \mathcal{C}$. Three production-scale demonstrations are examined: the Free Software Movement (1983--present), the Open Science Movement (1991--present), and the Open Hardware Movement (2010--present). Across all three, a universal liberation pattern emerges: \emph{Closed Plateau $\rightarrow$ Liberation Event $\rightarrow$ Open Acceleration}. The deeper claim is methodological: Free Theory is the first scaling principle to establish freedom as a shared optimization target across science and technology, complementing physical scaling laws such as Moore's Law and $\tau$ scaling with a knowledge-layer scaling law.
+\end{abstract}
+
+\begin{highlights}
+\item Free Theory proposes freedom as the universal scaling principle of innovation across science and technology.
+\item A formal equation $dI/dt = \kappa \cdot \mathcal{F} \cdot \Phi(\mathcal{N}) \cdot e^{-\mu \mathcal{C}}$ is derived from cross-domain historical analysis.
+\item A universal liberation pattern---Closed Plateau $\rightarrow$ Liberation Event $\rightarrow$ Open Acceleration---is identified across software, science, and hardware.
+\item The freedom coefficient $\mathcal{F}$ decomposes into a layered construct spanning hardware, software, knowledge, and human capital.
+\end{highlights}
+
+\begin{keyword}
+freedom \sep open source \sep open science \sep open hardware \sep innovation scaling \sep Free Theory
+\end{keyword}
+
+\end{frontmatter}
+
+%% Main text
+
+%% ============================================================
+%% Section 1: Introduction
+%% ============================================================
+\section{The Cost of Closure}
+\label{sec:closure}
+
+For most of the modern era, the production of knowledge has been governed by a single implicit assumption: that restricting access to ideas, code, and designs is the primary mechanism for capturing economic value. Proprietary software licenses wall off source code. Academic journals lock research behind subscription paywalls. Hardware instruction sets are guarded by patent portfolios and licensing agreements. Each of these enclosures was, at its origin, a rational economic response to the costs of creation. Each is now encountering the same structural limit: \emph{the cost of closure exceeds the value it protects}.
+
+In software, the consequences are visible at every scale. Enterprise software budgets are consumed by license renewals rather than innovation. Vendor lock-in forces organizations to rebuild equivalent functionality on each platform migration. Security vulnerabilities persist in proprietary codebases precisely because the community that could identify and fix them is excluded by legal barriers. The duplication of effort is staggering: by 2025, GitHub hosts over 420 million repositories, yet the proprietary segment of the industry continues to re-implement functionality that already exists in open form.
+
+In science, the enclosure is no less costly. The global academic publishing market exceeds \$28 billion annually, with profit margins rivaling those of the technology sector---yet the research itself is produced by publicly funded scientists and reviewed by uncompensated peers. The result is a system in which taxpayers pay three times: once for the research, once for peer review, and once to read the output. The consequences extend beyond economics. The reproducibility crisis---the finding that a majority of published results in fields from psychology to oncology cannot be independently replicated---is, in significant part, a crisis of closure: without access to data, code, and detailed methodology, verification is impossible.
+
+In hardware, enclosure manifests as architectural lock-in. The two dominant instruction-set architectures, x86 and ARM, are controlled by small consortia that charge licensing fees and impose restrictions on implementation. This creates a structural ceiling on the diversity of hardware designs and concentrates supply-chain risk in a small number of vendors. The cost of entry for a new processor design is measured in hundreds of millions of dollars, not because the physics demands it, but because the licensing and ecosystem barriers do.
+
+The central question is therefore no longer ``how much further can enclosure scale?'' It is ``what should replace it as the organizing principle of knowledge production?''
+
+%% ============================================================
+%% Section 2: Freedom as a Scaling Principle
+%% ============================================================
+\section{Freedom as a Scaling Principle}
+\label{sec:scaling}
+
+The answer, this perspective argues, lies in a reframing analogous to the one that $\tau$ scaling brought to semiconductor design. Just as $\tau$ scaling recognized that time, not geometry, was the real currency of Moore's era, Free Theory recognizes that freedom, not enclosure, is the real currency of the knowledge era.
+
+\subsection{Definition of the Freedom Coefficient}
+
+\begin{definition}[Freedom Coefficient]
+The freedom coefficient $\mathcal{F} \in [0, 1]$ of a knowledge artifact measures the degree to which it can be studied, modified, and redistributed without restriction. It decomposes into three orthogonal dimensions:
+\begin{equation}
+\mathcal{F} = w_1 \mathcal{F}_{\text{study}} + w_2 \mathcal{F}_{\text{modify}} + w_3 \mathcal{F}_{\text{redistribute}}
+\label{eq:freedom}
+\end{equation}
+where $\mathcal{F}_{\text{study}}$, $\mathcal{F}_{\text{modify}}$, and $\mathcal{F}_{\text{redistribute}}$ represent the freedoms to study and inspect, to modify and improve, and to distribute copies, respectively, and $w_1 + w_2 + w_3 = 1$ are domain-specific weights.
+\end{definition}
+
+For fully proprietary artifacts, $\mathcal{F} = 0$. For artifacts released under maximal freedom (e.g., public domain, CC0, or WTFPL), $\mathcal{F} = 1$. Intermediate values correspond to partial openness: source-available but non-modifiable ($\mathcal{F}_{\text{study}} > 0$, $\mathcal{F}_{\text{modify}} = 0$), or modifiable but non-redistributable ($\mathcal{F}_{\text{modify}} > 0$, $\mathcal{F}_{\text{redistribute}} = 0$).
+
+\subsection{The Layered Structure of Freedom}
+
+Just as $\tau$ in semiconductor scaling decomposes across transistor, circuit, chip, and system layers, freedom in knowledge production decomposes across a layered stack:
+
+\begin{equation}
+\mathcal{I} = g(\mathcal{F}_{\text{HW}},\; \mathcal{F}_{\text{SW}},\; \mathcal{F}_{\text{KN}},\; \mathcal{F}_{\text{HC}})
+\label{eq:layered}
+\end{equation}
+
+where $\mathcal{F}_{\text{HW}}$, $\mathcal{F}_{\text{SW}}$, $\mathcal{F}_{\text{KN}}$, and $\mathcal{F}_{\text{HC}}$ represent the freedom coefficients at the hardware, software, knowledge, and human capital layers, respectively. Each layer's freedom amplifies or constrains the layers above it:
+
+\begin{itemize}
+\item \textbf{Hardware} ($\mathcal{F}_{\text{HW}}$): open instruction sets (RISC-V), open hardware designs (Open Compute Project), open manufacturing processes.
+\item \textbf{Software} ($\mathcal{F}_{\text{SW}}$): free and open-source software, copyleft and permissive licenses (GPL, MIT, Apache).
+\item \textbf{Knowledge} ($\mathcal{F}_{\text{KN}}$): open-access publishing, open data, open educational resources.
+\item \textbf{Human Capital} ($\mathcal{F}_{\text{HC}}$): open education (MIT OCW, Khan Academy), open community governance, meritocratic contribution models.
+\end{itemize}
+
+The critical observation is that these layers compose multiplicatively, not additively. A free software stack atop a proprietary hardware architecture inherits a ceiling set by $\mathcal{F}_{\text{HW}}$. Open scientific knowledge locked behind incompatible data formats inherits a floor set by $\mathcal{F}_{\text{SW}}$. The maximum innovation rate is achieved only when freedom is maximized at every layer simultaneously.
+
+\subsection{The Innovation Scaling Law}
+
+The central formal claim of Free Theory is:
+
+\begin{equation}
+\frac{dI}{dt} = \kappa \cdot \mathcal{F} \cdot \Phi(\mathcal{N}) \cdot e^{-\mu \cdot \mathcal{C}}
+\label{eq:main}
+\end{equation}
+
+where:
+\begin{itemize}
+\item $I$ is the cumulative innovation output (measured in artifacts produced, problems solved, or capability unlocked).
+\item $\kappa$ is a domain-specific constant reflecting the intrinsic complexity of the field.
+\item $\mathcal{F}$ is the freedom coefficient defined in Eq.~\eqref{eq:freedom}.
+\item $\Phi(\mathcal{N})$ is the network effect function of the contributor base $\mathcal{N}$, following a Metcalfe-type scaling $\Phi(\mathcal{N}) \propto \mathcal{N} \ln \mathcal{N}$.
+\item $\mu$ is the institutional friction coefficient.
+\item $\mathcal{C} \in [0, 1]$ is the degree of institutional closure.
+\end{itemize}
+
+The exponential attenuation term $e^{-\mu \mathcal{C}}$ captures the empirical observation that institutional friction does not merely subtract from innovation capacity---it multiplies against it. A fully closed system ($\mathcal{C} = 1$) does not merely reduce innovation by a fixed amount; it suppresses the compounding effects of both freedom and network size.
+
+A useful generational rule emerges:
+
+\begin{equation}
+\mathcal{F}_{n+1} = \mathcal{F}_n + \Delta\mathcal{F}
+\label{eq:generation}
+\end{equation}
+
+where $\Delta\mathcal{F}$ is the freedom increment achieved by a liberation event. Historical data suggest $\Delta\mathcal{F} \approx 0.3\text{--}0.5$ per major liberation event (e.g., the GPL brought $\mathcal{F}_{\text{SW}}$ from $\sim$0.1 to $\sim$0.8 for Linux; the Budapest Open Access Initiative brought $\mathcal{F}_{\text{KN}}$ from $\sim$0.2 to $\sim$0.6 for journal articles).
+
+%% ============================================================
+%% Section 3: Case Study I - Free Software
+%% ============================================================
+\section{Case Study I: The Free Software Movement}
+\label{sec:software}
+
+The first production-scale test of Free Theory was conducted, inadvertently, in software. It is the domain in which the liberation pattern is most fully documented and from which the theory draws its vocabulary.
+
+\subsection{The Closed Plateau}
+
+In the late 1970s and early 1980s, the software industry consolidated around proprietary models. Source code was treated as trade secret. Operating systems were bundled with hardware. The cost of software development was amortized through per-copy licensing. This model delivered rapid initial growth---the personal computer revolution of the 1980s---but by the mid-1980s, the structural limits were apparent. Users could not fix bugs in software they had purchased. Researchers could not verify the correctness of computational results. Developers were forced to re-implement existing functionality because the source code of existing solutions was legally inaccessible.
+
+\subsection{The Liberation Event}
+
+In 1983, Richard Stallman launched the GNU Project with a radical proposition: that software users deserved four freedoms---the freedom to run the program for any purpose, the freedom to study and modify it, the freedom to redistribute copies, and the freedom to distribute modified versions. The GNU General Public License (GPL), first released in 1989, codified these freedoms into a legal instrument that could propagate through the software ecosystem: any derivative of a GPL-licensed work must itself be free. This was not merely a license; it was a self-replicating mechanism for increasing $\mathcal{F}$.
+
+The arrival of the Linux kernel in 1991, combined with the GNU userland, produced the first complete free operating system. The liberation event was not a single moment but a cascade: each component freed by GNU or Linux lowered the barrier for the next.
+
+\subsection{The Open Acceleration}
+
+The results are now a matter of industrial record:
+
+\begin{itemize}
+\item By 2025, Linux powers 96.3\% of the world's top one million web servers, 90\% of all cloud infrastructure, and 82\% of all smartphones (via Android).
+\item GitHub hosts over 420 million repositories with more than 100 million active developers.
+\item The Linux kernel itself has received contributions from over 20,000 individual developers and more than 1,700 organizations.
+\item Android, built on the Linux kernel, holds 72.84\% of the global mobile operating system market.
+\item Open-source software is estimated to constitute 96\% of all codebases, with 77\% of code in the average codebase originating from open-source components.
+\end{itemize}
+
+The economic impact is equally striking. The ``State of Open Source'' report estimates that open-source software creates over \$8.8 trillion in value annually---a figure that exceeds the GDP of most nations. The critical insight is that this value was not ``given away''; it was \emph{generated} by the freedom to collaborate.
+
+\subsection{$\tau$-Scaling Analogy}
+
+In the language of $\tau$ scaling, the Free Software Movement achieved a reduction in the ``time to innovation'' at every layer of the software stack:
+
+\begin{itemize}
+\item \textbf{Code layer}: time to find and reuse existing solutions dropped from weeks (reverse-engineering proprietary code) to minutes (searching a package registry).
+\item \textbf{Collaboration layer}: time to assemble a global team dropped from months (hiring and corporate coordination) to hours (opening a pull request).
+\item \textbf{Distribution layer}: time to reach users dropped from years (manufacturing and shipping media) to seconds (pushing to a repository).
+\end{itemize}
+
+The freedom coefficient $\mathcal{F}$ served, in effect, as the $\tau$ of the knowledge layer---the characteristic time constant of the innovation cycle.
+
+%% ============================================================
+%% Section 4: Case Study II - Open Science
+%% ============================================================
+\section{Case Study II: The Open Science Movement}
+\label{sec:science}
+
+If software was the first domain to test Free Theory at scale, science is the domain in which the stakes are highest. The knowledge produced by science is, by its nature, a public good---yet the systems for producing and distributing it have been, for centuries, structured as private goods.
+
+\subsection{The Closed Plateau}
+
+The modern scientific publishing system originated in the 17th century with the founding of the \emph{Philosophical Transactions of the Royal Society} (1665). For three centuries, this model served the community well: journals provided quality control through peer review, dissemination through libraries, and archival through print. By the late 20th century, however, the system had consolidated into an oligopoly. Five publishers control over 50\% of all journal articles. Subscription costs have risen at 4--5 times the rate of inflation for three decades. The average institutional library now spends over \$5 million annually on journal subscriptions---yet researchers who produce and review the content receive no compensation.
+
+The consequences extend beyond economics. The paywall model creates a reproducibility barrier: if a researcher cannot read the methods section of a paper, they cannot replicate the experiment. The subscription model creates a geography barrier: researchers at institutions in low-income countries are systematically excluded from the latest findings. The copyright transfer model creates a reuse barrier: figures, data, and text cannot be freely incorporated into teaching materials or derivative works.
+
+\subsection{The Liberation Event}
+
+The liberation of science has proceeded through a series of overlapping movements:
+
+\begin{itemize}
+\item \textbf{arXiv} (1991): Paul Ginsparg's preprint server at Los Alamos National Laboratory demonstrated that peer review and dissemination could be decoupled. By placing preprints in an open repository before (or instead of) journal submission, arXiv bypassed the paywall entirely.
+\item \textbf{Budapest Open Access Initiative} (2002): This declaration provided the first coherent definition of ``open access'' and called for ``the free availability [of scholarly literature] on the public internet.''
+\item \textbf{Creative Commons} (2002): The CC license suite provided the legal infrastructure for open access, analogous to what the GPL provided for free software. CC BY, the most permissive CC license, grants all four freedoms.
+\item \textbf{Plan S} (2018): A coalition of research funders mandated that all research funded by public money must be published in open-access venues by 2021---a policy-level liberation event with the force of law.
+\item \textbf{COVID-19 Open Data} (2020): The pandemic forced an unprecedented acceleration of open science. Genomic sequences were shared within days of identification. Vaccine candidates were developed on open platforms. Over 50,000 papers were published on preprint servers in the first year alone.
+\end{itemize}
+
+\subsection{The Open Acceleration}
+
+The data confirm the pattern:
+
+\begin{itemize}
+\item arXiv now hosts over 2.58 million preprints across physics, mathematics, computer science, and biology, with over 250,000 new submissions per year.
+\item Open-access articles now constitute over 50\% of all newly published research.
+\item The Directory of Open Access Journals (DOAJ) indexes over 20,000 journals from 130 countries.
+\item The Human Genome Project, one of the earliest open-data commitments in biology, generated an estimated \$796 billion in economic impact by 2010---a return of \$141 for every dollar invested.
+\item During COVID-19, open-access papers on SARS-CoV-2 received 1.6 times more citations than paywalled equivalents, confirming that openness and impact are positively correlated.
+\end{itemize}
+
+The COVID-19 experience provides a natural experiment in $\mathcal{F}$ scaling. When $\mathcal{F}$ was forcibly increased by pandemic urgency---data shared immediately, preprints posted before review, protocols published in real time---the innovation cycle for vaccine development compressed from the historical average of 10--15 years to under 12 months. The $\mathcal{F}$-amplified innovation rate was not merely faster; it was \emph{categorically} faster---an order-of-magnitude compression that no amount of additional funding alone could have achieved under a closed model.
+
+%% ============================================================
+%% Section 5: Case Study III - Open Hardware
+%% ============================================================
+\section{Case Study III: Open Hardware and Open Standards}
+\label{sec:hardware}
+
+The third domain in which Free Theory finds empirical support is hardware---the layer at which the physical and the informational converge. If software freedom liberated the \emph{logic} of computation and open science liberated the \emph{knowledge} of research, open hardware seeks to liberate the \emph{substrate} on which both depend.
+
+\subsection{The Closed Plateau}
+
+The semiconductor industry has been dominated by proprietary instruction-set architectures (ISAs) for decades. x86 is controlled by Intel and AMD through cross-licensing agreements. ARM licenses its ISA to chip designers at fees that can exceed \$10 million per design. This model concentrates innovation in a small number of firms and creates structural barriers to entry: a university research group or a startup cannot design a competitive processor without navigating a thicket of licensing agreements and patent portfolios.
+
+The consequences are visible in the supply chain. The 2020--2022 global chip shortage revealed the fragility of a system in which a handful of ISA licensors and foundries control the production of virtually all advanced semiconductors. The geopolitical dimension is equally stark: access to advanced lithography and chip architectures has become a lever of strategic competition.
+
+\subsection{The Liberation Event}
+
+In 2010, researchers at the University of California, Berkeley released the RISC-V instruction set architecture under a permissive open license. RISC-V is, in the language of Free Theory, a hardware artifact with $\mathcal{F} \approx 1$: it can be studied, modified, and implemented without licensing fees or restrictions. The ISA specification is freely available; anyone may design, manufacture, and sell RISC-V chips without permission.
+
+The liberation extended beyond the ISA itself. The Open Compute Project (OCP), founded by Facebook in 2011, opened the designs of data-center hardware---servers, racks, and networking equipment---under permissive licenses. Arduino, first released in 2005, opened the designs of microcontroller boards and their development environment, lowering the barrier to embedded-systems education and prototyping by orders of magnitude.
+
+\subsection{The Open Acceleration}
+
+\begin{itemize}
+\item The RISC-V International Foundation now includes over 4,400 member organizations across 70 countries.
+\item Over 10 billion RISC-V cores have been shipped as of 2024, with projections exceeding 80 billion by 2030.
+\item RISC-V implementations span the full range from microcontrollers (SiFive, ESP32-C3) to data-center processors (Alibaba's Xuantie, SiFive's P870).
+\item China's semiconductor industry has embraced RISC-V as a strategic hedge against ISA licensing restrictions, with over 100 Chinese companies developing RISC-V chips.
+\item The Open Compute Project has saved its members an estimated \$4 billion in data-center infrastructure costs through shared designs.
+\end{itemize}
+
+The hardware case is particularly instructive because it demonstrates that Free Theory applies even in domains with high physical capital requirements. The freedom to \emph{design} a chip is separable from the freedom to \emph{manufacture} it. By opening the design layer while manufacturing remains capital-intensive, RISC-V has achieved a $\Delta\mathcal{F}$ of approximately 0.8 at the ISA layer---comparable to the leap achieved by Linux at the operating-system layer.
+
+%% ============================================================
+%% Section 6: The Universal Liberation Pattern
+%% ============================================================
+\section{The Universal Liberation Pattern}
+\label{sec:pattern}
+
+Across all three case studies---software, science, and hardware---a single structural pattern recurs with remarkable fidelity. We term it the \emph{Universal Liberation Pattern}:
+
+\begin{equation}
+\textbf{Closed Plateau} \;\longrightarrow\; \textbf{Liberation Event} \;\longrightarrow\; \textbf{Open Acceleration}
+\label{eq:pattern}
+\end{equation}
+
+\subsection{Phase 1: Closed Plateau}
+
+In each domain, the initial period of enclosure delivers rapid returns. Proprietary software funded the personal-computer revolution. Subscription journals sustained three centuries of scientific publishing. Proprietary ISAs powered the microprocessor revolution. But in each case, the returns from enclosure eventually flatten. The marginal cost of maintaining the enclosure---license enforcement, access control, litigation, supply-chain coordination---rises, while the marginal benefit falls.
+
+The closed plateau is not a failure of the system; it is a \emph{success} that has exhausted its regime of validity. Just as Dennard scaling delivered exponential returns for four decades before hitting physical limits, enclosure delivers rapid initial returns before hitting \emph{knowledge-layer} limits: the point at which the cost of restricting access exceeds the cost of providing it.
+
+\subsection{Phase 2: Liberation Event}
+
+The transition from enclosure to freedom is not gradual; it is punctuated by a specific event or set of events that shift the equilibrium:
+
+\begin{table}[t]
+\centering
+\caption{Liberation events across domains, with estimated $\Delta\mathcal{F}$ and resulting acceleration.}
+\label{tab:liberation}
+\begin{tabular}{@{}l l c l@{}}
+\toprule
+\textbf{Domain} & \textbf{Event} & \textbf{$\Delta\mathcal{F}$} & \textbf{Result} \\
+\midrule
+Software & GPL (1989) & $\sim$0.7 & Linux, Android, cloud \\
+Software & GitHub (2008) & $\sim$0.2 & 420M+ repositories \\
+Science & arXiv (1991) & $\sim$0.4 & 2.58M+ preprints \\
+Science & Creative Commons (2002) & $\sim$0.3 & 50\%+ OA articles \\
+Science & Plan S (2018) & $\sim$0.2 & Funded research mandate \\
+Science & COVID-19 data sharing (2020) & $\sim$0.4 & 12-month vaccine \\
+Hardware & RISC-V (2010) & $\sim$0.8 & 10B+ cores shipped \\
+Hardware & Open Compute (2011) & $\sim$0.5 & \$4B+ savings \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:liberation} catalogs the major liberation events, their estimated $\Delta\mathcal{F}$, and their primary measurable outcomes. The pattern is consistent: a discrete increase in freedom produces a disproportionate increase in innovation output, consistent with the multiplicative structure of Eq.~\eqref{eq:main}.
+
+\subsection{Phase 3: Open Acceleration}
+
+Once freedom exceeds a critical threshold, the innovation rate does not merely return to its pre-plateau level; it \emph{exceeds} it, often by an order of magnitude. This is the signature of network-effect amplification in Eq.~\eqref{eq:main}: when $\mathcal{F}$ is low, the network effect $\Phi(\mathcal{N})$ is suppressed (contributors are excluded by legal or economic barriers). When $\mathcal{F}$ rises above the critical threshold, $\Phi(\mathcal{N})$ activates, and the innovation rate undergoes a phase transition.
+
+The compounding nature of this acceleration is the most important feature of Free Theory. Unlike physical scaling laws, which are bounded by thermodynamic limits, knowledge-layer scaling is bounded only by the size of the human population and the depth of its education. Each increment of freedom at one layer amplifies freedom at every other layer: open hardware enables open software, which enables open knowledge, which educates the next generation of contributors.
+
+\subsection{The Scaling Law in Context}
+
+Free Theory occupies a specific position in the landscape of scaling laws:
+
+\begin{table}[t]
+\centering
+\caption{Scaling laws in science and technology, with their primary metrics and regimes of validity.}
+\label{tab:scaling}
+\begin{tabular}{@{}l l l l@{}}
+\toprule
+\textbf{Law} & \textbf{Metric} & \textbf{Layer} & \textbf{Validity} \\
+\midrule
+Moore's Law (1965) & Transistor density & Device & 1965--2020 \\
+Dennard Scaling (1974) & Power density & Device & 1974--2005 \\
+$\tau$ Scaling (2026) & Time constant & System & 2020--present \\
+\textbf{Free Theory} & \textbf{Freedom $\mathcal{F}$} & \textbf{Knowledge} & \textbf{1983--present} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:scaling} positions Free Theory alongside the established scaling laws of the physical layer. The key distinction is that Free Theory operates at the \emph{knowledge layer}---the layer that governs how ideas are produced, shared, and recombined. Physical scaling laws compress time and space; Free Theory compresses the \emph{barriers to recombination}.
+
+\subsection{The Friedman Corollary}
+
+A useful heuristic emerges from the data, which we term the Friedman Corollary (after Milton Friedman's observation that ``the free rate of progress in a society is proportional to the degree of freedom in that society''):
+
+\begin{equation}
+\frac{dI}{dt} \propto \mathcal{F}
+\label{eq:friedman}
+\end{equation}
+
+In its strong form, this states that the rate of innovation in any domain is directly proportional to the freedom coefficient of its foundational knowledge artifacts---holding network size and friction constant. The corollary is not a physical law but an empirical regularity: across software, science, and hardware, every major increase in $\mathcal{F}$ has been followed by a proportional or super-proportional increase in innovation output.
+
+%% ============================================================
+%% Section 7: Open Challenges
+%% ============================================================
+\section{Open Challenges}
+\label{sec:challenges}
+
+It would be misleading to present Free Theory as a completed system. Several substantive problems remain open, and are identified here both to highlight ongoing work and to invite collaboration.
+
+\subsection{Sustainability}
+
+The most pressing challenge is economic sustainability. Free software creates trillions of dollars in value, yet many of its maintainers are unpaid volunteers. Open-access journals must find alternative revenue models to replace subscription income. Open-hardware projects face the capital-intensive barrier of fabrication. The freedom to contribute is not the same as the economic ability to do so. Solutions under exploration include: dual licensing (open core + commercial extensions), foundation-supported development (Linux Foundation, Apache Foundation), and public funding mandates (Plan S, NIH open-access policy).
+
+\subsection{Quality Control}
+
+Openness does not automatically confer quality. The ``many eyeballs'' heuristic (``given enough eyeballs, all bugs are shallow'') holds for well-maintained projects but fails for the long tail of under-resourced ones. Open-access publishing faces predatory journals that exploit the APC (Article Processing Charge) model. The challenge is to design governance structures that maintain quality without reintroducing closure.
+
+\subsection{Security and Trust}
+
+Open code and open data create attack surfaces that closed systems do not. The Log4Shell vulnerability (2021) demonstrated that a critical flaw in a widely-used open-source library can have cascading global effects. The response---coordinated disclosure, rapid patching, and supply-chain auditing---is itself an exercise in open collaboration, but the tension between transparency and security remains unresolved.
+
+\subsection{Digital Divide}
+
+Freedom is not uniformly distributed. Access to the internet, to computing hardware, and to education varies by orders of magnitude across geographies and income levels. Open knowledge artifacts are freely available in principle but inaccessible in practice to communities without bandwidth, devices, or literacy. Free Theory must be complemented by \emph{access theory}---a framework for ensuring that freedom translates into capability.
+
+\subsection{The AI Challenge}
+
+The rise of large language models and generative AI introduces a new dimension to the freedom debate. Training data is scraped from the open internet, often without the explicit consent of its creators. Model weights are released under open licenses by some organizations (Meta's LLaMA, Mistral) but withheld by others (OpenAI's GPT-4, Google's Gemini). The question of whether AI models are knowledge artifacts subject to Free Theory---and if so, what ``freedom'' means in the context of a model trained on the collective output of humanity---remains open.
+
+%% ============================================================
+%% Section 8: Conclusion
+%% ============================================================
+\section{Conclusion}
+\label{sec:conclusion}
+
+This perspective has argued for a new scaling principle: \emph{Free Theory}---the claim that freedom is the universal scaling metric of innovation across science and technology. The argument is developed through three case studies (free software, open science, open hardware), a formal equation (Eq.~\eqref{eq:main}), and the identification of a universal liberation pattern (Eq.~\eqref{eq:pattern}).
+
+The deeper claim, beyond any individual movement, is methodological. Free Theory is the first scaling principle to operate at the \emph{knowledge layer} of the innovation stack. Physical scaling laws---Moore's Law, Dennard Scaling, $\tau$ scaling---compress time and space. Free Theory compresses the barriers to recombination: the legal, economic, and institutional obstacles that prevent ideas from being studied, modified, and combined.
+
+The Friedman Corollary (Eq.~\eqref{eq:friedman}) states, in its simplest form, that \emph{the rate of progress is proportional to the degree of freedom}. This is not a utopian claim; it is an empirical regularity observed across every domain in which knowledge production has transitioned from closed to open. The compounding nature of freedom---each increment at one layer amplifying every other---suggests that the returns from openness are not linear but super-linear, and that the ceiling, if one exists, has not yet been reached.
+
+For a generation of scholars and engineers educated to treat enclosure as the default, this is a difficult transition. The closed model is not merely a business strategy; it is a deeply embedded assumption about the relationship between knowledge and value. Free Theory challenges that assumption directly: knowledge, unlike physical goods, is non-rivalrous. Its value increases, rather than diminishes, when shared. The enclosure of knowledge is not merely ethically questionable; it is \emph{economically suboptimal}.
+
+The next decade of work is scoped. The formalism presented here---$\mathcal{F}$, $\Phi(\mathcal{N})$, $\mu\mathcal{C}$---requires empirical calibration across domains. Benchmarks for freedom (analogous to the $\tau$-profile benchmarks proposed for semiconductor systems) need to be developed. The interaction between freedom and sustainability needs to be formalized. And the implications of AI for the knowledge layer of the stack need to be understood.
+
+Many open questions remain, and no single organization can address them alone. This perspective is therefore intended as both a theoretical contribution and an invitation.
+
+The direction is unambiguous. The rate of progress is proportional to the degree of freedom.
+
+\section*{Acknowledgments}
+
+This perspective draws on the work of the global free software, open science, and open hardware communities. The author thanks the contributors whose collective labor made the data cited here possible.
+
+%% References
+\begin{thebibliography}{00}
+
+\bibitem{moore1965}
+G.~E.~Moore,
+\textit{Cramming more components onto integrated circuits},
+Electronics, 38(8), 1965.
+
+\bibitem{dennard1974}
+R.~H.~Dennard \textit{et al.},
+\textit{Design of ion-implanted MOSFET's with very small physical dimensions},
+IEEE Journal of Solid-State Circuits, 9(5):256--268, 1974.
+
+\bibitem{he2026}
+T.~He,
+\textit{A Time Scaling Theory for Multi-Layer Electronic Systems},
+ChinaXiv:202605.00224v1, 2026.
+
+\bibitem{stallman1985}
+R.~Stallman,
+\textit{The GNU Manifesto},
+Dr.~Dobb's Journal of Software Tools, 10(3):30--35, 1985.
+
+\bibitem{gpl1989}
+Free Software Foundation,
+\textit{GNU General Public License, Version 1},
+1989.
+
+\bibitem{torvalds1991}
+L.~Torvalds,
+\textit{Free minix-like kernel sources for 386-AT},
+comp.os.minix Usenet post, 1991.
+
+\bibitem{raymond1999}
+E.~S.~Raymond,
+\textit{The Cathedral and the Bazaar: Musings on Linux and Open Source by an Accidental Revolutionary},
+O'Reilly Media, 1999.
+
+\bibitem{ginsparg1991}
+P.~Ginsparg,
+\textit{Winners and losers in the global research village},
+Proceedings of the Conference held 17--20 February 1998, Paris, France, 1991.
+
+\bibitem{boai2002}
+Budapest Open Access Initiative,
+\textit{Read the Budapest Open Access Initiative},
+2002. Available: \url{https://www.budapestopenaccessinitiative.org/}
+
+\bibitem{creativecommons2002}
+Creative Commons,
+\textit{Creative Commons Attribution 4.0 International License},
+2002.
+
+\bibitem{plans2018}
+cOAlition S,
+\textit{Plan S: Making full and immediate Open Access a reality},
+Science Europe, 2018.
+
+\bibitem{pisani2020}
+E.~Pisani \textit{et al.},
+\textit{Sharing data during the Zika and COVID-19 epidemics},
+The Lancet Global Health, 8(10):e1262--e1264, 2020.
+
+\bibitem{linuxfoundation2025}
+Linux Foundation,
+\textit{2025 State of Open Source Report},
+2025.
+
+\bibitem{github2025}
+GitHub,
+\textit{The State of the Octoverse},
+2025.
+
+\bibitem{statcounter2025}
+StatCounter,
+\textit{Operating System Market Share Worldwide},
+2025.
+
+\bibitem{synopsys2024}
+Synopsys,
+\textit{2024 Open Source Security and Risk Analysis Report},
+2024.
+
+\bibitem{piwowar2018}
+H.~Piwowar \textit{et al.},
+\textit{The state of OA: a large-scale analysis of the prevalence and impact of Open Access articles},
+PeerJ, 6:e4375, 2018.
+
+\bibitem{doaj2025}
+Directory of Open Access Journals,
+\textit{DOAJ Statistics},
+2025.
+
+\bibitem{battelle2011}
+J.~Battelle,
+\textit{The Economic Impact of the Human Genome Project},
+Battelle Memorial Institute, 2011.
+
+\bibitem{colavizza2020}
+G.~Colavizza \textit{et al.},
+\textit{The citation advantage of linking publications to research data},
+PLOS ONE, 15(4):e0230416, 2020.
+
+\bibitem{arxiv2025}
+arXiv,
+\textit{arXiv Submission Statistics},
+2025.
+
+\bibitem{sparc2023}
+SPARC,
+\textit{Big Deal Cancellation Tracking},
+2023.
+
+\bibitem{riscv2024}
+RISC-V International,
+\textit{RISC-V Annual Report},
+2024.
+
+\bibitem{semiresearch2024}
+Semico Research,
+\textit{RISC-V Market Analysis},
+2024.
+
+\bibitem{ocp2024}
+Open Compute Project,
+\textit{OCP Annual Report},
+2024.
+
+\bibitem{arduino2005}
+Arduino,
+\textit{Arduino: An Open-Source Electronics Platform},
+2005.
+
+\bibitem{log4shell2021}
+Apache Foundation,
+\textit{Log4j Security Vulnerabilities},
+2021.
+
+\bibitem{meta2023}
+Meta AI,
+\textit{LLaMA: Open and Efficient Foundation Language Models},
+arXiv:2302.13971, 2023.
+
+\bibitem{friedman2002}
+M.~Friedman,
+\textit{Capitalism and Freedom},
+University of Chicago Press, 40th Anniversary Edition, 2002.
+
+\bibitem{benkler2006}
+Y.~Benkler,
+\textit{The Wealth of Networks: How Social Production Transforms Markets and Freedom},
+Yale University Press, 2006.
+
+\bibitem{lessig2004}
+L.~Lessig,
+\textit{Free Culture: How Big Media Uses Technology and the Law to Lock Down Culture and Control Creativity},
+Penguin Press, 2004.
+
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,57 @@
+## Core LaTeX auxiliary files
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex
+*.synctex(busy)
+*.synctex.gz
+*.synctex.gz(busy)
+
+## Generated PDF (uncomment if you want to track source only)
+# *.pdf
+
+## Bibliography
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+
+## Index / glossary
+*.idx
+*.ilg
+*.ind
+*.ist
+*.glo
+*.gls
+*.glg
+*.acn
+*.acr
+*.alg
+
+## Build directory
+*.spl
+
+## LaTeX intermediate
+*.dvi
+*.ps
+*.eps
+*.nav
+*.snm
+*.vrb
+*.xdv
+
+## Editor-specific
+*.swp
+*.swo
+*~
+\#*\#
+.#*
+
+## OS
+Thumbs.db
+.DS_Store
